@@ -1,8 +1,8 @@
 {
   "stores": {
     "hkn": {
-      "lastCrawlAt": "2026-12-19T01:05:33.945Z",
-      "nextCrawlAt": "2026-12-19T03:05:33.945Z",
+      "lastCrawlAt": "2026-12-19T06:49:45.924Z",
+      "nextCrawlAt": "2026-12-19T08:49:45.924Z",
       "lastResult": "fallback",
       "lastChangedKinds": [],
       "status": "fallback",
@@ -11,8 +11,8 @@
       "intervalMinutes": 120
     },
     "hn": {
-      "lastCrawlAt": "2026-12-19T01:05:33.945Z",
-      "nextCrawlAt": "2026-12-19T01:35:33.945Z",
+      "lastCrawlAt": "2026-12-19T06:49:45.924Z",
+      "nextCrawlAt": "2026-12-19T07:19:45.924Z",
       "lastResult": "fallback",
       "lastChangedKinds": [],
       "status": "fallback",
@@ -20,8 +20,8 @@
       "error": "fetch failed"
     },
     "kkvh": {
-      "lastCrawlAt": "2026-12-19T01:05:33.945Z",
-      "nextCrawlAt": "2026-12-19T03:05:33.945Z",
+      "lastCrawlAt": "2026-12-19T06:49:45.924Z",
+      "nextCrawlAt": "2026-12-19T08:49:45.924Z",
       "lastResult": "unchanged",
       "lastChangedKinds": [],
       "status": "ok",
